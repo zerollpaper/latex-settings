@@ -7,7 +7,7 @@
 
 ## ファイルの構成
 ```txt
-latex_settings
+latex-settings
 ├── latexmkrc                     : latexmk の設定ファイル
 ├── .vscode                       : VSCode 設定ファイル群
 │   ├── settings.json             : VSCode 全体の設定
@@ -30,7 +30,7 @@ latex_settings
 `my-latex-project` はご自身の LaTeX プロジェクトのディレクトリ名に置き換えてください。  
 
 ```bash
-git clone git@github.com:zerollpaper/latex_settings.git my-latex-project
+git clone git@github.com:zerollpaper/latex-settings.git my-latex-project
 cd my-latex-project
 rm -rf .git
 ```
